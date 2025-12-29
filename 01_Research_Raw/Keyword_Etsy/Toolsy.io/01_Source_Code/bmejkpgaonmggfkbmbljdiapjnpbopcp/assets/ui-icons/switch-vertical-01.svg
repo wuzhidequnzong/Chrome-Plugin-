@@ -1,0 +1,9 @@
+<svg width="64" height="132" viewBox="0 0 64 132" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="0.5" y="0.5" width="63" height="131" rx="4.5" stroke="#9747FF" stroke-dasharray="10 5"/>
+<path d="M27 36V24M27 24L23 28M27 24L31 28" stroke="#AFADAC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path opacity="0.5" d="M37 28V40M37 40L33 36M37 40L41 36" stroke="#AFADAC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M37 62V74M37 74L41 70M37 74L33 70" stroke="#AFADAC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path opacity="0.5" d="M27 70V58M27 58L31 62M27 58L23 62" stroke="#AFADAC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path opacity="0.5" d="M37 96V108M37 108L41 104M37 108L33 104" stroke="#AFADAC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path opacity="0.5" d="M27 104V92M27 92L31 96M27 92L23 96" stroke="#AFADAC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
